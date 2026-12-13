@@ -12,7 +12,7 @@ This PowerShell script turns off Nova in Firefox's browser chrome, New Tab page,
    cd "C:\path\to\firefox-disable-nova-main"
    ~~~
 
-4. Run the script and reopen Firefox. The execution-policy setting applies to this PowerShell process only.
+4. Run the script and reopen Firefox.
 
    ~~~powershell
    powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Disable-FirefoxNova.ps1
@@ -24,7 +24,7 @@ This PowerShell script turns off Nova in Firefox's browser chrome, New Tab page,
    - `browser.newtabpage.activity-stream.nova.enabled`
    - `pdfjs.enableNova`
 
-If Firefox is installed somewhere else or you have several installations, give the script the folder containing the intended `firefox.exe`. Microsoft Store installations are outside this guide's scope.
+If Firefox is installed somewhere else or you have several installations, give the script the folder containing the intended `firefox.exe`. Microsoft Store installations are not supported.
 
 ~~~powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Disable-FirefoxNova.ps1 -FirefoxDir "D:\Apps\Firefox"
